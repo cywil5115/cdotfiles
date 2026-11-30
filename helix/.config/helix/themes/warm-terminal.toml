@@ -1,0 +1,157 @@
+# Warm Terminal — Dark Cocoa
+# Version 1.0
+
+# Core UI
+"ui.background" = { bg = "#211C19" }
+"ui.text" = "#E8DFD3"
+"ui.text.focus" = "#F5EBDD"
+"ui.text.inactive" = "#887D72"
+
+"ui.gutter" = { fg = "#766B61", bg = "#211C19" }
+"ui.gutter.selected" = { fg = "#E8DFD3", bg = "#302925" }
+
+"ui.linenr" = "#766B61"
+"ui.linenr.selected" = "#E8DFD3"
+
+# Cursor and selection
+"ui.cursor" = { fg = "#211C19", bg = "#E9856B" }
+"ui.cursor.normal" = { fg = "#211C19", bg = "#E9856B" }
+"ui.cursor.insert" = { fg = "#211C19", bg = "#A9C786" }
+"ui.cursor.select" = { fg = "#211C19", bg = "#82C5D0" }
+"ui.cursor.match" = { fg = "#211C19", bg = "#E8B85F" }
+
+"ui.selection" = { bg = "#493A31" }
+"ui.selection.primary" = { bg = "#594438" }
+
+# Editor highlights
+"ui.cursorline" = { bg = "#28221E" }
+"ui.highlight" = { bg = "#493A31" }
+"ui.highlight.frameline" = { bg = "#302925" }
+
+"ui.virtual" = "#766B61"
+"ui.virtual.ruler" = { bg = "#302925" }
+"ui.virtual.indent-guide" = "#493A31"
+"ui.virtual.whitespace" = "#493A31"
+
+# Statusline
+"ui.statusline" = { fg = "#E8DFD3", bg = "#302A25" }
+"ui.statusline.inactive" = { fg = "#887D72", bg = "#211C19" }
+"ui.statusline.separator" = "#493A31"
+"ui.statusline.normal" = { fg = "#211C19", bg = "#A9C786" }
+"ui.statusline.insert" = { fg = "#211C19", bg = "#82C5D0" }
+"ui.statusline.select" = { fg = "#211C19", bg = "#E8B85F" }
+
+# Menus and popups
+"ui.popup" = { fg = "#E8DFD3", bg = "#302A25" }
+"ui.popup.info" = { fg = "#82C5D0" }
+"ui.window" = "#493A31"
+"ui.help" = { fg = "#E8DFD3", bg = "#302A25" }
+
+"ui.menu" = { fg = "#E8DFD3", bg = "#302A25" }
+"ui.menu.selected" = { fg = "#211C19", bg = "#E8B85F" }
+"ui.menu.scroll" = { fg = "#E9856B", bg = "#493A31" }
+
+"ui.picker.header" = { fg = "#E8B85F", bg = "#302A25" }
+"ui.picker.header.column" = "#887D72"
+"ui.picker.header.column.active" = "#E9856B"
+
+# Diagnostics
+"diagnostic.error" = { underline = { color = "#D96750", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "#E8B85F", style = "curl" } }
+"diagnostic.info" = { underline = { color = "#82C5D0", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "#A9C786", style = "curl" } }
+
+"error" = "#D96750"
+"warning" = "#E8B85F"
+"info" = "#82C5D0"
+"hint" = "#A9C786"
+
+# Git / Diff
+"diff.plus" = "#A9C786"
+"diff.plus.gutter" = "#A9C786"
+"diff.minus" = "#D96750"
+"diff.minus.gutter" = "#D96750"
+"diff.delta" = "#E8B85F"
+"diff.delta.gutter" = "#E8B85F"
+"diff.conflict" = "#E9856B"
+"ui.debug.breakpoint" = "#D96750"
+"ui.debug.active" = "#E8B85F"
+
+# General syntax
+"attribute" = "#E8B85F"
+"boolean" = "#E8B85F"
+"constant" = "#E8B85F"
+"constant.builtin" = "#E8B85F"
+"constant.numeric" = "#E8B85F"
+
+"constructor" = "#E8B85F"
+"function" = "#82C5D0"
+"function.builtin" = "#82C5D0"
+"function.method" = "#82C5D0"
+"function.macro" = "#E8B85F"
+
+"keyword" = "#E9856B"
+"keyword.control" = "#E9856B"
+"keyword.directive" = "#E8B85F"
+"operator" = "#D7C7B5"
+"punctuation" = "#C8BCAF"
+"punctuation.bracket" = "#C8BCAF"
+"punctuation.delimiter" = "#887D72"
+
+"string" = "#A9C786"
+"string.special" = "#82C5D0"
+"string.escape" = "#E9856B"
+"character" = "#A9C786"
+
+"type" = "#A9C786"
+"type.builtin" = "#A9C786"
+"type.enum" = "#A9C786"
+"type.parameter" = "#82C5D0"
+
+"variable" = "#E8DFD3"
+"variable.builtin" = "#E9856B"
+"variable.parameter" = "#D7C7B5"
+"variable.other.member" = "#A9C786"
+
+"namespace" = "#82C5D0"
+"label" = "#82C5D0"
+"special" = "#E9856B"
+
+"comment" = { fg = "#887D72", modifiers = ["italic"] }
+
+# Markdown
+"markup.heading" = { fg = "#E9856B", modifiers = ["bold"] }
+"markup.heading.1" = { fg = "#E9856B", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "#E8B85F", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "#E8DFD3", modifiers = ["bold"] }
+"markup.heading.4" = "#A9C786"
+"markup.heading.5" = "#82C5D0"
+"markup.heading.6" = "#887D72"
+"markup.heading.marker" = "#887D72"
+
+"markup.bold" = { fg = "#E8DFD3", modifiers = ["bold"] }
+"markup.italic" = { fg = "#82C5D0", modifiers = ["italic"] }
+"markup.strikethrough" = { fg = "#887D72", modifiers = ["crossed_out"] }
+
+"markup.link" = "#82C5D0"
+"markup.link.url" = { fg = "#887D72", modifiers = ["italic"] }
+"markup.link.text" = "#A9C786"
+"markup.link.label" = "#E8B85F"
+
+"markup.quote" = { fg = "#A9C786", modifiers = ["italic"] }
+"markup.list" = "#E8B85F"
+"markup.list.unnumbered" = "#E9856B"
+"markup.list.numbered" = "#E8B85F"
+"markup.list.checked" = "#A9C786"
+"markup.list.unchecked" = "#887D72"
+
+"markup.raw" = { fg = "#A9C786", bg = "#302A25" }
+"markup.raw.inline" = { fg = "#A9C786", bg = "#302A25" }
+"markup.raw.block" = { fg = "#A9C786", bg = "#302A25" }
+
+# Embedded code / special
+"embedded" = "#E8B85F"
+"markup.math" = "#E8B85F"
+
+# Miscellaneous
+"tabstop" = { fg = "#E9856B", bg = "#493A31" }

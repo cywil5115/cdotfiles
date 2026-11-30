@@ -1,0 +1,30 @@
+# Warm Terminal — Dark Cocoa
+
+background = #211C19
+foreground = #E8DFD3
+
+cursor-color = #E9856B
+cursor-text = #211C19
+
+selection-background = #594438
+selection-foreground = #F5EBDD
+
+# ANSI normal
+palette = 0=#302A25
+palette = 1=#D96750
+palette = 2=#A9C786
+palette = 3=#E8B85F
+palette = 4=#8EA6B8
+palette = 5=#B98FA5
+palette = 6=#82C5D0
+palette = 7=#E8DFD3
+
+# ANSI bright
+palette = 8=#766B61
+palette = 9=#E9856B
+palette = 10=#B9D69A
+palette = 11=#F0C878
+palette = 12=#A6BDD0
+palette = 13=#D0A6B9
+palette = 14=#A1D5D8
+palette = 15=#F5EBDD
