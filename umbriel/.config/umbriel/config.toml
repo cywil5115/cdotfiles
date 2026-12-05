@@ -102,6 +102,7 @@ blur_optimized = false
 "Super+Alt+L" = { action = "spawn swaylock", repeat = false }
 "Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+B" = { action = "spawn flatpak run app.zen_browser.zen", repeat = false }
+"Mod+E" = { action = "spawn nautilus", repeat = false }
 "Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 
 # Audio and brightness

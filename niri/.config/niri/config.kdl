@@ -381,6 +381,7 @@ binds {
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
     Mod+X hotkey-overlay-title="Power Menu" { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+B hotkey-overlay-title="Zen Browser" { spawn-sh "flatpak run app.zen_browser.zen"; }
+    Mod+E hotkey-overlay-title="Files: nautilus" { spawn "nautilus"; }
     Mod+Space { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
