@@ -1,4 +1,4 @@
-theme = "warm-terminal"
+theme = "kanso_ink"
 
 [editor]
 line-number = "absolute"
